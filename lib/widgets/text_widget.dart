@@ -5,15 +5,13 @@ class TextWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      debugShowCheckedModeBanner: false,
-      home: Scaffold(
+    return Scaffold(
         appBar: AppBar(
           title: const Text(
             'Belajar Text Widget',
             style: TextStyle(color: Colors.white),
           ),
-          backgroundColor: Colors.purpleAccent,
+          backgroundColor: const Color.fromARGB(255, 203, 72, 72),
         ),
         body: Center(
           child: Column(
@@ -59,7 +57,6 @@ class TextWidget extends StatelessWidget {
             ],
           ),
         ),
-      ),
-    );
+      );
   }
 }

@@ -5,12 +5,10 @@ class CenterWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      debugShowCheckedModeBanner: false,
-      home: Scaffold(
+    return Scaffold(
         appBar: AppBar(
           title: const Text('Belajar Center'),
-          backgroundColor: Colors.purpleAccent,
+          backgroundColor: const Color.fromARGB(255, 203, 72, 72),
         ),
         body: const Center(
           child: Column(
@@ -23,7 +21,6 @@ class CenterWidget extends StatelessWidget {
             ],
           ),
         ),
-      ),
-    );
+      );
   }
 }

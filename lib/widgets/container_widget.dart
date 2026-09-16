@@ -5,22 +5,20 @@ class ContainerWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      debugShowCheckedModeBanner: false,
-      home: Scaffold(
+    return Scaffold(
         appBar: AppBar(
           title: const Text(
             'Belajar Container Widget',
             style: TextStyle(color: Colors.white),
           ),
-          backgroundColor: Colors.purpleAccent,
+          backgroundColor: const Color.fromARGB(255, 203, 72, 72),
         ),
         body: Center(
           child: Container(
             width: 300,
             padding: const EdgeInsets.all(20),
             decoration: BoxDecoration(
-              color: Colors.deepPurple,
+              color: const Color.fromARGB(255, 203, 72, 72),
               borderRadius: BorderRadius.circular(20),
               boxShadow: const [
                 BoxShadow(
@@ -59,7 +57,6 @@ class ContainerWidget extends StatelessWidget {
             ),
           ),
         ),
-      ),
-    );
+      );
   }
 }
