@@ -49,7 +49,7 @@ class _ImageWidgetState extends State<ImageWidget> {
               'Megumin',
               textAlign: TextAlign.center,
               style: TextStyle(
-                color: const Color.fromARGB(255, 203, 72, 72),
+                color: Color.fromARGB(255, 203, 72, 72),
                 fontSize: 18,
               ),
             ),

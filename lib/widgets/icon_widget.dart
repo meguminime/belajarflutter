@@ -19,14 +19,14 @@ class IconWidget extends StatelessWidget {
             children: const [
               Icon(
                 Icons.phone_android,
-                color: const Color.fromARGB(255, 203, 72, 72),
+                color: Color.fromARGB(255, 203, 72, 72),
                 size: 60,
               ),
               SizedBox(height: 15),
               Text(
                 'Mobile Development',
                 style: TextStyle(
-                  color: const Color.fromARGB(255, 203, 72, 72),
+                  color: Color.fromARGB(255, 203, 72, 72),
                   fontSize: 22,
                   fontWeight: FontWeight.bold,
                 ),
@@ -36,7 +36,7 @@ class IconWidget extends StatelessWidget {
                 'Belajar Flutter menggunakan Icon',
                 textAlign: TextAlign.center,
                 style: TextStyle(
-                  color: const Color.fromARGB(255, 203, 72, 72),
+                  color: Color.fromARGB(255, 203, 72, 72),
                 ),
               ),
             ],

@@ -7,6 +7,10 @@ import 'package:flutter_application_1/widgets/padding_widget.dart';
 import 'package:flutter_application_1/widgets/icon_widget.dart';
 import 'package:flutter_application_1/widgets/image_widget.dart';
 import 'package:flutter_application_1/widgets/card_widget.dart';
+import 'package:flutter_application_1/widgets/row_widget.dart';
+import 'package:flutter_application_1/widgets/column_widget.dart';
+import 'package:flutter_application_1/widgets/stack_widget.dart';
+import 'package:flutter_application_1/widgets/tugas1_widget.dart';
 
 class MenuPage extends StatelessWidget {
   const MenuPage({super.key});
@@ -112,7 +116,7 @@ class MenuPage extends StatelessWidget {
               ),
             ),
           ),
-           GestureDetector(
+          GestureDetector(
             onTap: () {
               Navigator.push(
                 context,
@@ -185,6 +189,182 @@ class MenuPage extends StatelessWidget {
                 ),
               ),
             ),
+          ),
+          buildLayoutButtons(context),
+          
+          // Bagian Banner Evaluasi dan Tombol Tugas
+          const SizedBox(height: 20),
+          Container(
+            width: double.infinity,
+            padding: const EdgeInsets.symmetric(vertical: 12),
+            color: const Color.fromARGB(255, 181, 63, 63),
+            alignment: Alignment.center,
+            child: const Text(
+              'EVALUASI',
+              style: TextStyle(
+                color: Colors.white,
+                fontWeight: FontWeight.bold,
+                fontSize: 15,
+                letterSpacing: 0.8,
+              ),
+            ),
+          ),
+          Container(height: 5, color: Colors.yellow),
+          Padding(
+            padding: const EdgeInsets.symmetric(vertical: 18),
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+              children: [
+                ElevatedButton(
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => const Tugas1Widget(),
+                      ),
+                    );
+                  },
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Colors.yellow,
+                    foregroundColor: const Color(0xFF2196F3),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 24,
+                      vertical: 12,
+                    ),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(4),
+                    ),
+                  ),
+                  child: const Text(
+                    'TUGAS 1',
+                    style: TextStyle(fontWeight: FontWeight.bold),
+                  ),
+                ),
+                ElevatedButton(
+                  onPressed: () {
+                    // Kamu bisa isi Navigator untuk Tugas 2 di sini nanti
+                  },
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Colors.yellow,
+                    foregroundColor: const Color(0xFF2196F3),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 24,
+                      vertical: 12,
+                    ),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(4),
+                    ),
+                  ),
+                  child: const Text(
+                    'TUGAS 2',
+                    style: TextStyle(fontWeight: FontWeight.bold),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget buildLayoutButtons(BuildContext context) {
+    return SizedBox(
+      width: double.infinity,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.center,
+        children: [
+          const Padding(
+            padding: EdgeInsets.only(top: 10, bottom: 10),
+            child: Text(
+              'Layout Widgets',
+              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
+            ),
+          ),
+          Wrap(
+            spacing: 10,
+            runSpacing: 10,
+            children: [
+              ElevatedButton(
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => const RowWidget()),
+                  );
+                },
+                style: ElevatedButton.styleFrom(
+                    backgroundColor: const Color.fromARGB(255, 203, 72, 72)),
+                child: const Text('Row', style: TextStyle(color: Colors.white)),
+              ),
+              ElevatedButton(
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                        builder: (context) => const ColumnWidget()),
+                  );
+                },
+                style: ElevatedButton.styleFrom(
+                    backgroundColor: const Color.fromARGB(255, 203, 72, 72)),
+                child: const Text('Column',
+                    style: TextStyle(color: Colors.white)),
+              ),
+              ElevatedButton(
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                        builder: (context) => const StackWidget()),
+                  );
+                },
+                style: ElevatedButton.styleFrom(
+                    backgroundColor: const Color.fromARGB(255, 203, 72, 72)),
+                child: const Text('Stack',
+                    style: TextStyle(color: Colors.white)),
+              ),
+              ElevatedButton(
+                onPressed: () {},
+                style: ElevatedButton.styleFrom(
+                    backgroundColor: const Color.fromARGB(255, 203, 72, 72)),
+                child: const Text('Expanded',
+                    style: TextStyle(color: Colors.white)),
+              ),
+              ElevatedButton(
+                onPressed: () {},
+                style: ElevatedButton.styleFrom(
+                    backgroundColor: const Color.fromARGB(255, 203, 72, 72)),
+                child: const Text('Flexible',
+                    style: TextStyle(color: Colors.white)),
+              ),
+              ElevatedButton(
+                onPressed: () {},
+                style: ElevatedButton.styleFrom(
+                    backgroundColor: const Color.fromARGB(255, 203, 72, 72)),
+                child:
+                    const Text('Align', style: TextStyle(color: Colors.white)),
+              ),
+              ElevatedButton(
+                onPressed: () {},
+                style: ElevatedButton.styleFrom(
+                    backgroundColor: const Color.fromARGB(255, 203, 72, 72)),
+                child:
+                    const Text('Wrap', style: TextStyle(color: Colors.white)),
+              ),
+              ElevatedButton(
+                onPressed: () {},
+                style: ElevatedButton.styleFrom(
+                    backgroundColor: const Color.fromARGB(255, 203, 72, 72)),
+                child: const Text('ListView',
+                    style: TextStyle(color: Colors.white)),
+              ),
+              ElevatedButton(
+                onPressed: () {},
+                style: ElevatedButton.styleFrom(
+                    backgroundColor: const Color.fromARGB(255, 203, 72, 72)),
+                child: const Text('GridView',
+                    style: TextStyle(color: Colors.white)),
+              ),
+            ],
           ),
         ],
       ),
