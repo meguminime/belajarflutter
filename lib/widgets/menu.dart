@@ -10,7 +10,11 @@ import 'package:flutter_application_1/widgets/card_widget.dart';
 import 'package:flutter_application_1/widgets/row_widget.dart';
 import 'package:flutter_application_1/widgets/column_widget.dart';
 import 'package:flutter_application_1/widgets/stack_widget.dart';
+import 'package:flutter_application_1/widgets/expanded_widget.dart';
+import 'package:flutter_application_1/widgets/flexible_widget.dart';
+import 'package:flutter_application_1/widgets/align_widget.dart';
 import 'package:flutter_application_1/widgets/tugas1_widget.dart';
+import 'package:flutter_application_1/widgets/tugas2_widget.dart';
 
 class MenuPage extends StatelessWidget {
   const MenuPage({super.key});
@@ -242,7 +246,12 @@ class MenuPage extends StatelessWidget {
                 ),
                 ElevatedButton(
                   onPressed: () {
-                    // Kamu bisa isi Navigator untuk Tugas 2 di sini nanti
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => const Tugas2Widget(),
+                      ),
+                    );
                   },
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Colors.yellow,
@@ -260,6 +269,7 @@ class MenuPage extends StatelessWidget {
                     style: TextStyle(fontWeight: FontWeight.bold),
                   ),
                 ),
+                
               ],
             ),
           ),
@@ -323,21 +333,39 @@ class MenuPage extends StatelessWidget {
                     style: TextStyle(color: Colors.white)),
               ),
               ElevatedButton(
-                onPressed: () {},
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                        builder: (context) => const ExpandedWidget()),
+                  );
+                },
                 style: ElevatedButton.styleFrom(
                     backgroundColor: const Color.fromARGB(255, 203, 72, 72)),
                 child: const Text('Expanded',
                     style: TextStyle(color: Colors.white)),
               ),
               ElevatedButton(
-                onPressed: () {},
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                        builder: (context) => const FlexibleWidget()),
+                  );
+                },
                 style: ElevatedButton.styleFrom(
                     backgroundColor: const Color.fromARGB(255, 203, 72, 72)),
                 child: const Text('Flexible',
                     style: TextStyle(color: Colors.white)),
               ),
               ElevatedButton(
-                onPressed: () {},
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                        builder: (context) => const AlignWidget()),
+                  );
+                },
                 style: ElevatedButton.styleFrom(
                     backgroundColor: const Color.fromARGB(255, 203, 72, 72)),
                 child:
